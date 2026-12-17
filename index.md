@@ -33,8 +33,6 @@ We share data only with the services above: Supabase (account and progress), Goo
 ### Retention
 Account data is kept until you delete your account. Analytics and crash data are kept for the periods set in Firebase.
 
-### Children
-[CONFIRM: the app is not directed to children under 13 / the age you chose in the stores.]
 
 ### Changes and contact
 We may update this policy and will change the date above. Questions: erenkaraaa47@gmail.com
